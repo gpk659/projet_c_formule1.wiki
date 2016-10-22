@@ -1,4 +1,4 @@
-## Première partie : gestion des séances d’essai, des qualifications et de la course
+## Gestion des séances d’essai, des qualifications et de la course
 
 ### Lors des séances d’essais (P1, P2, P3) :
 
