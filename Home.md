@@ -25,4 +25,5 @@ o Q2, durée 15 minutes, qui élimine les 6 voitures suivantes (qui occuperont l
 o Q3, durée 12 minutes, qui permet de classer les 10 voitures restantes pour établir les 10 premières places sur la grille de départ de la course
 
 * Dimanche après-midi, la course en elle-même.
-
+[Première partie](https://github.com/gpk659/projet_c_formule1/wiki/Premi%C3%A8re-partie)
+[Seconde partie](https://github.com/gpk659/projet_c_formule1/wiki/Seconde-partie)
