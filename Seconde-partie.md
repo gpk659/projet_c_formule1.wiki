@@ -1,6 +1,6 @@
 ## Gestion des drapeaux de course et de la voiture de sécurité
 
-### ## Durant la course, différents drapeaux peuvent être présentés aux pilotes :
+### Durant la course, différents drapeaux peuvent être présentés aux pilotes :
 
 * Drapeau bleu : destiné aux pilotes doublés. Un pilote qui a un tour de retard est obligé de laisser passer un pilote qui va plus vite que lui (qui le double).
 
