@@ -1,5 +1,7 @@
 # Projet Système TP Janvier 2017
 
+![Image circuit](https://cdnb1.artstation.com/p/assets/images/images/000/117/549/large/dima-goryainov-nurburgring-2.jpg?1403987271)
+
 Le but du projet est de gérer un week-end complet d’un grand prix de Formule 1, depuis les séances d’essais du vendredi jusqu’à la course du dimanche, en passant par les essais du samedi et la séance de qualifications.
 
 Il y a 22 voitures engagées dans un grand prix.
