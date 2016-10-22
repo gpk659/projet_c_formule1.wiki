@@ -26,8 +26,6 @@ o Q3, durée 12 minutes, qui permet de classer les 10 voitures restantes pour é
 
 * Dimanche après-midi, la course en elle-même.
 
-Votre projet devra prendre en charge les choses suivantes.
-
 ## Première partie : gestion des séances d’essai, des qualifications et de la course
 
 Lors des séances d’essais (P1, P2, P3) :
@@ -46,7 +44,7 @@ Lors des séances d’essais (P1, P2, P3) :
 
 * Conserver le classement final à la fin de la séance
 
-Lors des qualifications (Q1, Q2, Q3) :
+### Lors des qualifications (Q1, Q2, Q3) :
 
 * Relever les temps dans les 3 secteurs à chaque passage pour chaque voiture
 
@@ -68,7 +66,7 @@ Lors des qualifications (Q1, Q2, Q3) :
 
 * Conserver le classement final à la fin des 3 séances (ce sera l’ordre de départ pour la course)
 
-Lors de la course :
+### Lors de la course :
 
 * Le premier classement est l’ordre sur la grille de départ
 
