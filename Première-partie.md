@@ -1,5 +1,7 @@
 ## Gestion des séances d’essai, des qualifications et de la course
 
+![Circuit](http://cdn6.bigcommerce.com/s-1tjuhfvr/product_images/uploaded_images/nurburgring-circuit-map.jpg?t=1458658279)
+
 ### Lors des séances d’essais (P1, P2, P3) :
 
 * Relever les temps dans les 3 secteurs à chaque passage pour chaque voiture
