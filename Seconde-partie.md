@@ -1,4 +1,4 @@
-## Seconde partie : gestion des drapeaux de course et de la voiture de sécurité
+## Gestion des drapeaux de course et de la voiture de sécurité
 
 ### ## Durant la course, différents drapeaux peuvent être présentés aux pilotes :
 
