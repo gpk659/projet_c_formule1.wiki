@@ -10,6 +10,8 @@ Leurs numéros sont : 44, 6, 5, 7, 3, 33, 19, 77, 11, 27, 26, 55, 14, 22, 9, 12,
 
 Un circuit de F1 est divisé en 3 secteurs (S1, S2, S3).
 
+***
+
 ### Le calendrier d’un week-end de F1 est établi comme suit :
 
 * Vendredi matin, une séance d’essais libres d’1h30 (P1)
