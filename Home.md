@@ -1,4 +1,4 @@
-Projet Système TP Janvier 2017
+# Projet Système TP Janvier 2017
 
 Le but du projet est de gérer un week-end complet d’un grand prix de Formule 1, depuis les séances d’essais du vendredi jusqu’à la course du dimanche, en passant par les essais du samedi et la séance de qualifications.
 
@@ -8,7 +8,7 @@ Leurs numéros sont : 44, 6, 5, 7, 3, 33, 19, 77, 11, 27, 26, 55, 14, 22, 9, 12,
 
 Un circuit de F1 est divisé en 3 secteurs (S1, S2, S3).
 
-Le calendrier d’un week-end de F1 est établi comme suit :
+### Le calendrier d’un week-end de F1 est établi comme suit :
 
 * Vendredi matin, une séance d’essais libres d’1h30 (P1)
 
@@ -28,7 +28,7 @@ o Q3, durée 12 minutes, qui permet de classer les 10 voitures restantes pour é
 
 Votre projet devra prendre en charge les choses suivantes.
 
-Première partie : gestion des séances d’essai, des qualifications et de la course
+## Première partie : gestion des séances d’essai, des qualifications et de la course
 
 Lors des séances d’essais (P1, P2, P3) :
 
@@ -88,7 +88,7 @@ Lors de la course :
 
 Remarque : les stands se trouvent toujours dans le secteur 3.
 
-Seconde partie : gestion des drapeaux de course et de la voiture de sécurité
+## Seconde partie : gestion des drapeaux de course et de la voiture de sécurité
 
 Durant la course, différents drapeaux peuvent être présentés aux pilotes :
 
