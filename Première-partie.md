@@ -2,6 +2,8 @@
 
 ![Circuit](http://cdn6.bigcommerce.com/s-1tjuhfvr/product_images/uploaded_images/nurburgring-circuit-map.jpg?t=1458658279)
 
+***
+
 ### Lors des séances d’essais (P1, P2, P3) :
 
 * Relever les temps dans les 3 secteurs à chaque passage pour chaque voiture
@@ -17,6 +19,8 @@
 * Dans ces 2 derniers cas, on conserve toujours le meilleur temps de la voiture et celle-ci reste dans le classement
 
 * Conserver le classement final à la fin de la séance
+
+***
 
 ### Lors des qualifications (Q1, Q2, Q3) :
 
@@ -39,6 +43,8 @@
 * Le classement de Q3 attribue les places 1 à 10 de la grille de départ
 
 * Conserver le classement final à la fin des 3 séances (ce sera l’ordre de départ pour la course)
+
+***
 
 ### Lors de la course :
 
